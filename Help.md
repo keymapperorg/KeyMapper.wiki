@@ -17,6 +17,9 @@ Open the Key Mapper app and click "Fix" where it says "the input method service 
 1.	Click on the “Choose keyboard” (“Choose input method” on older devices) notification. Or you can click the Key Mapper “Click to choose input method” notification if you have enabled it in the Key Mapper settings.
 2.	Click “Key Mapper Input Method”.
 
+### How do I go back to my default keyboard?
+Change the active keyboard as described above.
+
 ### Why isn’t the Key Mapper “choose input method” notification working?
 For Android 8.1 and newer root is required since Google has blocked the ability for apps to open the input method picker outside of the app.
 
