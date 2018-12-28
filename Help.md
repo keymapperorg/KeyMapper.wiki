@@ -14,7 +14,8 @@ Open the Key Mapper app and click "Fix" where it says "the input method service 
 3.	Click on “Key Mapper Input Method” to enable the input method service. The toggle may be hidden under sub-menus on some devices.
 
 #### To choose Key Mapper as the active keyboard:
-1.	Click on the “Choose keyboard” (“Choose input method” on older devices) notification.
-2.	Choose “Key Mapper Input Method”
+1.	Click on the “Choose keyboard” (“Choose input method” on older devices) notification. Or you can click the Key Mapper “Click to choose input method” notification if you have enabled it in the Key Mapper settings.
+2.	Click “Key Mapper Input Method”.
+
 
 
