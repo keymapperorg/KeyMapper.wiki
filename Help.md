@@ -21,7 +21,7 @@ Open the Key Mapper app and click "Fix" where it says "the input method service 
 Change the active keyboard as described above.
 
 ### Why isn’t the Key Mapper “choose input method” notification working?
-For Android 8.1 and newer root is required since Google has blocked the ability for apps to open the input method picker outside of the app.
+For Android 8.1 and newer root is required since Google has blocked the ability for apps to open the input method picker outside of the app. If your device isn’t rooted, Use the system “Change keyboard” notification instead.
 
 
 
