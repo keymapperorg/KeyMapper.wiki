@@ -8,7 +8,7 @@ Open the Key Mapper app and click “Fix”, where it says, “the accessibility
 ### Why aren’t the “Keycode”, “Key” and “Text block” actions working?
 The Key Mapper input method must be enabled in your device settings and chosen as the active keyboard.
 #### To enable the input method service:
-Open the Key Mapper app and click "Fix" where it says "the input method service must be enabled". If that doesn't work…
+Open the Key Mapper app and click "Fix" where it says, "the input method service must be enabled". If that doesn't work…
 1.	Open your device Settings app.
 2.	Find and open the “Languages and Input” section. On some devices it might not be on the main screen and is sometimes under “System”.
 3.	Click on “Key Mapper Input Method” to enable the input method service. The toggle may be hidden under sub-menus on some devices.
