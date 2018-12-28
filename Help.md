@@ -1,14 +1,20 @@
 ### How do I enable the accessibility service?
+Open the Key Mapper app and click “Fix”, where it says, “the accessibility service must be enabled”. If that doesn’t work…
+1. Open your device Settings app.
+2. Find and open the “Accessibility” section. On some devices it might not be on the main screen and is sometimes under “System”.
+3. Click the Key Mapper listing.
+4. Press the switch to enable the Key Mapper accessibility service.
 
-Open the Key Mapper app and click “Fix” where it says, “the accessibility service must be enabled”. If that doesn’t work…
+### Why aren’t the “Keycode”, “Key” and “Text block” actions working?
+The Key Mapper input method must be enabled in your device settings and chosen as the active keyboard.
+#### To enable the input method service:
+Open the Key Mapper app and click "Fix" where it says "the input method service must be enabled". If that doesn't work…
+1.	Open your device Settings app.
+2.	Find and open the “Languages and Input” section. On some devices it might not be on the main screen and is sometimes under “System”.
+3.	Click on “Key Mapper Input Method” to enable the input method service. The toggle may be hidden under sub-menus on some devices.
 
-1. Open your device Settings app
-2. Open the “Accessibility” section. On some devices it might not be on the main screen and is sometimes under “System”.
-3. Click the Key Mapper listing
-4. Press the switch to enable the Key Mapper accessibility service
- 
-### Why are the “Keycode”, “Key” and “Text block” actions not working?
+#### To choose Key Mapper as the active keyboard:
+1.	Click on the “Choose keyboard” (“Choose input method” on older devices) notification.
+2.	Choose “Key Mapper Input Method”
 
-The Key Mapper input method must be enabled in your device settings and chosen as the current keyboard.
 
-To enable the input method service, open the Key Mapper app and click "Fix" where it says "the input method service must be enabled". If that doesn't work…
