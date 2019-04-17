@@ -1,4 +1,4 @@
-## How do I translate the app?
+## Translations 🌍
 
 1. Download this [file](https://github.com/sds100/KeyMapper/blob/master/app/src/main/res/values/strings.xml) or copy the raw text for it from [here](https://raw.githubusercontent.com/sds100/KeyMapper/master/app/src/main/res/values/strings.xml).
 
