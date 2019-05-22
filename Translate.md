@@ -14,4 +14,4 @@
  
 3. Email me the translated strings.xml file at developer.sds100@gmail.com and state which language it is translated to. I can probably figure out which language it is but just want to be sure.
 
-4. Thank you. 😁
+4. Thank you.
