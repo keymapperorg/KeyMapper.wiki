@@ -3,11 +3,11 @@
 1. Download this [file](https://github.com/sds100/KeyMapper/blob/master/app/src/main/res/values/strings.xml) or copy the raw text for it from [here](https://raw.githubusercontent.com/sds100/KeyMapper/master/app/src/main/res/values/strings.xml).
 
 2. You will see something like this on each line...  
-`<string name="no_key_maps">You haven\'t created any keymaps!</string>
+`You haven\'t created any keymaps!
 `  
 
    or maybe something like this...  
-`    <string name="ime_service_label" translatable="false">Key Mapper Input Method</string>
+`name="ime_service_label" translatable="false">Key Mapper Input Method
 `
 
    Translate the text after the `>`. For example, translate `You haven\'t created any keymaps!` in the first line above. If the line has `translatable=false`, DON'T translate it.
