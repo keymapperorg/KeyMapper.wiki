@@ -1,3 +1,6 @@
+### Why don't my volume buttons work when I press them?
+Give the app Do Not Disturb access in your device settings. At the top of the homescreen in the Key Mapper app there is a "Fix" button to do this.
+
 ### Why aren't my mappings working?
 If you have made sure they are enabled and they have atleast one trigger, restart the accessibility service by turning it off and on again (help below). If that doesn't work, report an issue (help below) to the developer describing your configuration (e.g the chosen action, trigger, Android version and your device/ROM).
 
