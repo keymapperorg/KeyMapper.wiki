@@ -37,4 +37,4 @@ Change the active keyboard as described above.
 For Android 8.1 and newer root is required since Google has blocked the ability for apps to open the input method picker outside of the app. If your device isn’t rooted, Use the Android system's “Change keyboard” notification instead.
 
 ### How can I report an issue?
-Open the About activity and click “Rate and Review” to leave a review on the Google Play store or go to the XDA thread linked in the README and About activity. Or send an email to developer.sds100@gmail.com. 😀
+Open the About activity and click “Rate and Review” to leave a review on the Google Play store or go to the XDA thread, Telegram Channel linked in the README and About activity. Or send an email to developer.sds100@gmail.com. 😀
