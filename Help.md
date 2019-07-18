@@ -1,3 +1,6 @@
+### Why doesn't the app open in DEX mode?
+Samsung Dex doesn't allow apps with a 3rd party keyboard to open while in Dex mode. You can still configure key maps while out of Dex mode and your key maps which don't require the Key Mapper Keyboard will still work in Dex mode.
+
 ### Why don't my volume buttons work when I press them?
 Give the app Do Not Disturb access in your device settings. At the top of the homescreen in the Key Mapper app there is a "Fix" button to do this.
 
