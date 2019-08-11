@@ -17,6 +17,14 @@ Open the Key Mapper app and click “Fix”, where it says, “the accessibility
 3. Click the Key Mapper listing.
 4. Press the switch to enable the Key Mapper accessibility service.
 
+If there isn't an Accessibility settings page on your device...
+follow the instructions below to give the app permission to write to secure settings.
+
+### How do I give the app permission to write to secure settings?
+1. Download the [Android SDK platform tools](https://developer.android.com/studio/releases/platform-tools.html) from here and unzip it.
+2. Open a terminal/command-prompt in the folder you downloaded.
+3. Type "adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS"
+
 ### Why can't I use the on screen keyboard with the Key Mapper keyboard?
 Some users have wondered why they can't use the on-screen keyboard while using the Key Mapper keyboard and this is why...
 I originally made the app so I could map the keys on my Bluetooth keyboard to the correct characters since it was made for an iPad. A limitation of Android is an app can only input characters and keys if it is the SELECTED input method, which is why the Key Mapper keyboard needs to be chosen to use the Keycode, Key and Text actions. I didn't design it to have an on-screen keyboard since I would be using the physical keyboard anyway. But after multiple requests and suggestions I have decided to implement the AOSP keyboard into the Key Mapper keyboard at some point. This is also why there are a few settings controlling when to show the keyboard, since I wanted to make switching between the on-screen keyboard and the Key Mapper keyboard seamless.
