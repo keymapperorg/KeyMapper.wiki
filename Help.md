@@ -24,6 +24,7 @@ follow the instructions below to give the app permission to write to secure sett
 1. Download the [Android SDK platform tools](https://developer.android.com/studio/releases/platform-tools.html) from here and unzip it.
 2. Open a terminal/command-prompt in the folder you downloaded.
 3. Type "adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS"
+4. You can now enable the accessibility service and choose the Key Mapper keyboard without going into the Android settings. This permission persists across reboots and needs to be granted everytime you install the app. More features which rely on this permission will come in the future. 😀
 
 ### Why can't I use the on screen keyboard with the Key Mapper keyboard?
 Some users have wondered why they can't use the on-screen keyboard while using the Key Mapper keyboard and this is why...
