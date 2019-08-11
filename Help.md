@@ -10,7 +10,6 @@ If you have made sure they are enabled and they have atleast one trigger, restar
 ### Why doesn't the app uninstall?
 You have probably enabled the app's device administrator in your device's settings. To uninstall the app, you must turn it OFF. The location of the device admin settings page varies widely on devices but on skins close to stock-Android it is under "Security" -> "Device admin apps".
 
-## [Accessibility Service](https://github.com/sds100/KeyMapper/wiki/Help)
 ### How do I enable the accessibility service?
 Open the Key Mapper app and click “Fix”, where it says, “the accessibility service must be enabled”. If that doesn’t work…
 1. Open your device Settings app.
