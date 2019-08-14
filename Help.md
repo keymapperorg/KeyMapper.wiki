@@ -23,10 +23,13 @@ If there isn't an Accessibility settings page on your device, follow the instruc
 If your device is rooted, Key Mapper can grant itself the permission by enabling the "Key Mapper has root permissions" toggle in the settings.
 
 If your device isn't rooted...
-1. Download the [Android SDK platform tools](https://developer.android.com/studio/releases/platform-tools.html) from here and unzip it.
-2. Open a terminal/command-prompt in the folder you downloaded.
-3. Type "adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS"
-4. You can now enable the accessibility service and choose the Key Mapper keyboard without going into the Android settings. This permission persists across reboots and needs to be granted everytime you install the app. More features which rely on this permission will come in the future. 😀
+1. Enable developer options on your device by going to device Settings -> About Phone and tapping Build Number many times until it says you've enabled developer options. The location of the Build Number may vary between devices.
+2. Enable USB Debugging in developer options and plug your device into your PC.
+3. Download the [Android SDK platform tools](https://developer.android.com/studio/releases/platform-tools.html) from here and unzip it.
+4. Open a terminal/command prompt in the folder you downloaded.
+5. Type "adb devices" and your device should show up in the list after you click the prompt on your phone to allow USB debugging from your PC.
+6. Type "adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS"
+7. You can now enable the accessibility service and choose the Key Mapper keyboard without going into the Android settings. This permission persists across reboots and needs to be granted everytime you install the app. More features which rely on this permission will come in the future. 😀
 
 ### Why can't I use the on screen keyboard with the Key Mapper keyboard?
 Some users have wondered why they can't use the on-screen keyboard while using the Key Mapper keyboard and this is why...
