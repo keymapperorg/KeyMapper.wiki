@@ -19,7 +19,7 @@ Open the Key Mapper app and click “Fix”, where it says, “the accessibility
 
 If there isn't an Accessibility settings page on your device, follow the instructions below to give the app permission to write to secure settings.
 
-### How do I give the app permission to write to secure settings?
+### How do I give the app WRITE_SECURE_SETTINGS permission?
 If your device is rooted, Key Mapper can grant itself the permission by enabling the "Key Mapper has root permissions" toggle in the settings.
 
 If your device isn't rooted...
