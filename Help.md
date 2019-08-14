@@ -17,8 +17,7 @@ Open the Key Mapper app and click “Fix”, where it says, “the accessibility
 3. Click the Key Mapper listing.
 4. Press the switch to enable the Key Mapper accessibility service.
 
-If there isn't an Accessibility settings page on your device...
-follow the instructions below to give the app permission to write to secure settings.
+If there isn't an Accessibility settings page on your device, follow the instructions below to give the app permission to write to secure settings.
 
 ### How do I give the app permission to write to secure settings?
 If your device is rooted, Key Mapper can grant itself the permission by enabling the "Key Mapper has root permissions" toggle in the settings.
