@@ -21,6 +21,9 @@ If there isn't an Accessibility settings page on your device...
 follow the instructions below to give the app permission to write to secure settings.
 
 ### How do I give the app permission to write to secure settings?
+If your device is rooted, Key Mapper can grant itself the permission by enabling the "Key Mapper has root permissions" toggle in the settings.
+
+If your device isn't rooted...
 1. Download the [Android SDK platform tools](https://developer.android.com/studio/releases/platform-tools.html) from here and unzip it.
 2. Open a terminal/command-prompt in the folder you downloaded.
 3. Type "adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS"
