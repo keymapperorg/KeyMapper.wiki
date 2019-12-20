@@ -53,5 +53,8 @@ Change the active keyboard as described above.
 ### Why isn’t the Key Mapper “choose keyboard” notification working?
 For Android 8.1 and newer root is required since Google has blocked the ability for apps to open the input method picker outside of the app. If your device isn’t rooted, Use the Android system's “Change keyboard” notification instead.
 
+### Volume increases to max/minimum when pressing power and the respective volume button when the phone is off
+This seems to be a bug with accessibility services on Android Pie and newer. It happens with the Macrodroid app as well when you only enable the accessibility which filters keyevents. I tested Key Mapper with no code in the onKeyEvent function in the acceessibility service and it still happens. I've tested it on a rooted OOS Android 10 OnePlus 6T, rooted stock Android Pie custom ROM on the OnePlus 6t, non-rooted OOS Android 10 OnePlus 7 Pro.
+
 ### How can I report an issue?
 Open the About activity and click “Rate and Review” to leave a review on the Google Play store or go to the XDA thread, Telegram Channel linked in the README and About activity. Or send an email to developer.sds100@gmail.com. 😀
