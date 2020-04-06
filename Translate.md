@@ -1,5 +1,3 @@
-## Translations
-
 You can translate by using our [CrowdIn page](https://crowdin.com/project/key-mapper) (preferred method) or by translating and emailing me the strings file as described below.
 
 1. Download this [file](https://github.com/sds100/KeyMapper/blob/master/app/src/main/res/values/strings.xml) or copy the raw text for it from [here](https://raw.githubusercontent.com/sds100/KeyMapper/master/app/src/main/res/values/strings.xml).
