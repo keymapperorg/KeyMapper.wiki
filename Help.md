@@ -1,3 +1,9 @@
+### Why don't my keymaps work outside the app but they do work when the app is open?
+Disable all battery and memory optimisation features on your device. If you have a Xiaomi device enable "no battery restrictions" for this app.
+
+### Why aren't buttons on my Bluetooth device detected?
+Many Bluetooth devices (like headphones) don't work unfortunately. Bluetooth keyboards work most of the time. 
+
 ### Why doesn't the app open in DEX mode?
 Samsung Dex doesn't allow apps with a 3rd party keyboard to open while in Dex mode. You can still configure key maps while out of Dex mode and your key maps which don't require the Key Mapper keyboard will still work in Dex mode.
 
