@@ -11,7 +11,7 @@ Samsung Dex doesn't allow apps with a 3rd party keyboard to open while in Dex mo
 Give the app Do Not Disturb access in your device settings. At the top of the homescreen in the Key Mapper app there is a "Fix" button to do this.
 
 ### Why aren't my mappings working?
-If you have made sure they are enabled and they have atleast one trigger, restart the accessibility service by turning it off and on again (help below). If that doesn't work, report an issue (help below) to the developer describing your configuration (e.g the chosen action, trigger, Android version and your device/ROM).
+If you have made sure they are enabled and they have a trigger, restart the accessibility service by turning it off and on again (help below). If that doesn't work, report an issue (bottom of this page) to the developer describing your configuration (e.g the chosen action, trigger, Android version and your device/ROM).
 
 ### Why doesn't the app uninstall?
 You have probably enabled the app's device administrator in your device's settings. To uninstall the app, you must turn it OFF. The location of the device admin settings page varies widely on devices but on skins close to stock-Android it is under "Security" -> "Device admin apps".
@@ -50,11 +50,11 @@ Open the Key Mapper app and click "Fix" where it says, "the keyboard must be ena
 3.	Click on “Key Mapper Keyboard” to enable the keyboard. The toggle may be hidden under sub-menus on some devices.
 
 #### To choose Key Mapper as the active keyboard: ⌨️
-1.	Click on the “Choose keyboard” (“Choose input method” on older devices) notification. Or you can click the Key Mapper “Click to choose keyboard” notification if you have enabled it in the Key Mapper settings.
+1.	Click on the “Choose keyboard” (“Choose input method” on older devices) notification. Or you can click "Choose Keyboard" by opening the menu at the bottom of the home screen within the app.
 2.	Click “Key Mapper Input Method”.
 
 ### How do I go back to my default keyboard?
-Change the active keyboard as described above.
+Change the active keyboard as described above to your preferred keyboard.
 
 ### Why isn’t the Key Mapper “choose keyboard” notification working?
 For Android 8.1 and newer root is required since Google has blocked the ability for apps to open the input method picker outside of the app. If your device isn’t rooted, Use the Android system's “Change keyboard” notification instead.
