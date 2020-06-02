@@ -63,4 +63,7 @@ For Android 8.1 and newer root is required since Google has blocked the ability 
 This seems to be a bug with accessibility services on Android Pie and newer for some devices. It happens with the Macrodroid app as well when you only enable their accessibility service which filters keyevents. I tested Key Mapper with no code in the onKeyEvent function in the accessibility service and it still happens. I've tested it on a rooted OOS Android 10 OnePlus 6T, rooted stock Android Pie custom ROM on the OnePlus 6t, non-rooted OOS Android 10 OnePlus 7 Pro. It doesn't seem to happen with Android 10 on the Pixel 2.
 
 ### How can I report an issue?
-Open the About activity and click “Rate and Review” to leave a review on the Google Play store or go to the XDA thread, Telegram Channel linked in the README and About activity. Or send an email to developer.sds100@gmail.com. 😀
+The preferred way is to create a Github issue. If you can't do that then leave a review on the Google Play store or go to the XDA thread, [Discord](https://discord.gg/Suj6nyw) server linked in the README and About activity. 😀
+
+### Nothing here helps. I need even more help!
+Head over to the [Discord](https://discord.gg/Suj6nyw) server and someone will probably help you! If you don't have Discord, politely email the developer at developer.sds100@gmail.com.
