@@ -33,8 +33,8 @@ If your device isn't rooted...
 2. Enable USB Debugging in developer options and plug your device into your PC.
 3. Download the [Android SDK platform tools](https://developer.android.com/studio/releases/platform-tools.html) from here and unzip it.
 4. Open a terminal/command prompt in the unzipped folder.
-5. Type "adb devices" and your device should show up in the list after you click the prompt on your phone to allow USB debugging from your PC.
-6. Type "adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS". The package name is io.github.sds100.keymapper.**ci** for CI builds.
+5. Type `adb devices` and your device should show up in the list after you click the prompt on your phone to allow USB debugging from your PC.
+6. Type `adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS`. The package name is `io.github.sds100.keymapper.ci` for CI builds.
 7. You can now enable the accessibility service and choose the Key Mapper keyboard without going into the Android settings. This permission persists across reboots and needs to be granted everytime you install the app. More features which rely on this permission will come in the future. 😀
 
 ### Why can't I use the on screen keyboard with the Key Mapper keyboard?
