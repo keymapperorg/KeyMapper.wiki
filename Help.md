@@ -62,6 +62,35 @@ For Android 8.1 and newer root is required since Google has blocked the ability 
 ### Volume increases to max/minimum when pressing power and the respective volume button when the phone is off
 This seems to be a bug with accessibility services on Android Pie and newer for some devices. It happens with the Macrodroid app as well when you only enable their accessibility service which filters keyevents. I tested Key Mapper with no code in the onKeyEvent function in the accessibility service and it still happens. I've tested it on a rooted OOS Android 10 OnePlus 6T, rooted stock Android Pie custom ROM on the OnePlus 6t, non-rooted OOS Android 10 OnePlus 7 Pro. It doesn't seem to happen with Android 10 on the Pixel 2.
 
+### Why can't I remap some of my Joy Con buttons?
+Not all the Joy Con buttons are visible to accessibility services. There isn't anything the developer can do.
+
+##### Working:
+* Button (name in app)
+* ZL (Button L2)
+* L (Button L1)
+* - (Select)
+* + (Start)
+* Left analog stick button (unknown keycode 0)
+* ZR (Button R2)
+* R (Button R1)
+* X (Button X)
+* Y (Button Y)
+* B (Button B)
+* A (Button A)
+* Home (Home)
+* Volume up (Vol up)
+* Volume down (Vol down)
+
+##### Not working:
+* Screenshot button
+* All D-Pad buttons (used by OS)
+* Both analog sticks (used by OS)
+* Right analog stick button
+* SR and SL (left joycon)
+* SR and SL (right joycon)
+* Power button
+
 ### How can I report an issue?
 The preferred way is to create a Github issue. If you can't do that then leave a review on the Google Play store or go to the XDA thread, [Discord](https://discord.gg/Suj6nyw) server linked in the README and About activity. 😀
 
