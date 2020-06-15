@@ -65,6 +65,7 @@ This seems to be a bug with accessibility services on Android Pie and newer for 
 ### Why can't I remap some of my Joy Con buttons?
 Not all the Joy Con buttons are visible to accessibility services. There isn't anything the developer can do.
 
+We tested the app on SwitchRoot Android and this is what works...
 ##### Working:
 * Button (name in app)
 * ZL (Button L2)
