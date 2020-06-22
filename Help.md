@@ -92,6 +92,12 @@ We tested the app on SwitchRoot Android and this is what works...
 * SR and SL (right joycon)
 * Power button
 
+### Supported keys for screen off triggers and constraint
+This feature only works on rooted devices and Key Mapper version 2.1.0+.
+Let the developer know about any keys you would also like to be supported.
+* Volume Up
+* Volume Down
+
 ### How can I report an issue?
 The preferred way is to create a Github issue. If you can't do that then leave a review on the Google Play store or go to the XDA thread, [Discord](https://discord.gg/Suj6nyw) server linked in the README and About activity. 😀
 
