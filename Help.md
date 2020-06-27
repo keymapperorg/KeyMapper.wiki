@@ -67,7 +67,6 @@ Not all the Joy Con buttons are visible to accessibility services. There isn't a
 
 We tested the app on SwitchRoot Android and this is what works...
 ##### Working:
-* Button (name in app)
 * ZL (Button L2)
 * L (Button L1)
 * \- (Select)
