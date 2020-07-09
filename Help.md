@@ -1,3 +1,25 @@
+## HELP!!! I have no keyboard!!! 😱😱
+**Don't panic!** You still have your normal keyboard on your phone, I just haven't added one to the Key Mapper keyboard _yet_. So switch back to your other keyboard.
+
+This is why...
+
+I originally made the app so I could map the keys on my Bluetooth keyboard to the correct characters since it was made for an iPad. A limitation of Android is an app can only input characters and keys if it is the SELECTED input method, which is why the Key Mapper keyboard needs to be chosen to use the KeyEvent and Text actions. I didn't design it to have an on-screen keyboard since I would be using the physical keyboard anyway. But after many requests and complaints I will implement the AOSP keyboard into the Key Mapper keyboard. This is also why there are a few settings controlling when to show the keyboard, since I wanted to make switching between the on-screen keyboard and the Key Mapper keyboard as simple as possible.
+
+## Why aren't my Keymaps being triggered?
+1. Disable all battery and memory optimisation features on your device!
+2. Try **REBOOTING!**
+3. If you have made sure they are enabled and they have a trigger, restart the accessibility service by turning it off and on again (help below).
+If none of these solve your problem, report an issue (bottom of this page).
+
+### How do I enable the accessibility service?
+Open the Key Mapper app and click “Fix”, where it says, “the accessibility service must be enabled”. If that doesn’t work…
+1. Open your device Settings app.
+2. Find and open the “Accessibility” section. On some devices it might not be on the main screen and is sometimes under “System”.
+3. Click the Key Mapper listing.
+4. Press the switch to enable the Key Mapper accessibility service.
+
+If there isn't an Accessibility settings page on your device, follow the instructions on this page to give the app WRITE_SECURE_SETTINGS permission.
+
 ### Why don't my keymaps work outside the app but they do work when the app is open?
 Disable all battery and memory optimisation features on your device. If you have a Xiaomi device enable "no battery restrictions" for this app.
 
@@ -10,20 +32,8 @@ Samsung Dex doesn't allow apps with a 3rd party keyboard to open while in Dex mo
 ### Why don't my volume buttons work when I press them?
 Give the app Do Not Disturb access in your device settings. At the top of the homescreen in the Key Mapper app there is a "Fix" button to do this.
 
-### Why aren't my mappings working?
-If you have made sure they are enabled and they have a trigger, restart the accessibility service by turning it off and on again (help below). If that doesn't work, report an issue (bottom of this page) to the developer describing your configuration (e.g the chosen action, trigger, Android version and your device/ROM).
-
 ### Why doesn't the app uninstall?
 You have probably enabled the app's device administrator in your device's settings. To uninstall the app, you must turn it OFF. The location of the device admin settings page varies widely on devices but on skins close to stock-Android it is under "Security" -> "Device admin apps".
-
-### How do I enable the accessibility service?
-Open the Key Mapper app and click “Fix”, where it says, “the accessibility service must be enabled”. If that doesn’t work…
-1. Open your device Settings app.
-2. Find and open the “Accessibility” section. On some devices it might not be on the main screen and is sometimes under “System”.
-3. Click the Key Mapper listing.
-4. Press the switch to enable the Key Mapper accessibility service.
-
-If there isn't an Accessibility settings page on your device, follow the instructions below to give the app permission to write to secure settings.
 
 ### How do I give the app WRITE_SECURE_SETTINGS permission?
 If your device is rooted, Key Mapper can grant itself the permission by enabling the "Key Mapper has root permissions" toggle in the settings.
@@ -36,10 +46,6 @@ If your device isn't rooted...
 5. Type `adb devices` and your device should show up in the list after you click the prompt on your phone to allow USB debugging from your PC.
 6. Type `adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS`. The package name is `io.github.sds100.keymapper.ci` for CI builds.
 7. You can now enable the accessibility service and choose the Key Mapper keyboard without going into the Android settings. This permission persists across reboots and needs to be granted everytime you install the app. More features which rely on this permission will come in the future. 😀
-
-### Why can't I use the on screen keyboard with the Key Mapper keyboard?
-Some users have wondered why they can't use the on-screen keyboard while using the Key Mapper keyboard and this is why...
-I originally made the app so I could map the keys on my Bluetooth keyboard to the correct characters since it was made for an iPad. A limitation of Android is an app can only input characters and keys if it is the SELECTED input method, which is why the Key Mapper keyboard needs to be chosen to use the Keycode, Key and Text actions. I didn't design it to have an on-screen keyboard since I would be using the physical keyboard anyway. But after multiple requests and suggestions I have decided to implement the AOSP keyboard into the Key Mapper keyboard at some point. This is also why there are a few settings controlling when to show the keyboard, since I wanted to make switching between the on-screen keyboard and the Key Mapper keyboard seamless.
 
 ### Why aren’t the “Keycode”, “Key” and “Text” actions working?
 The Key Mapper keyboard must be enabled in your device settings and chosen as the active keyboard.
