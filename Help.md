@@ -1,4 +1,5 @@
 ## HELP!!! I have no keyboard!!! 😱😱
+#### This doesn't apply for Key Mapper 2.1.0+
 **Don't panic!** You still have your normal keyboard on your phone, I just haven't added one to the Key Mapper keyboard _yet_. So switch back to your other keyboard.
 
 This is why...
