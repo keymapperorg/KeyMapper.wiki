@@ -1,9 +1,24 @@
 ## HELP!!! I have no keyboard!!! 😱😱
-**Don't panic!** You still have your normal keyboard on your phone, I just haven't added one to the Key Mapper keyboard _yet_. So switch back to your other keyboard.
+**Don't panic!** You still have your normal keyboard on your phone, I just haven't added one to the Key Mapper keyboard _yet_. So switch back to your other keyboard. It is coming in the 2.1 release. 
 
 This is why...
 
 I originally made the app so I could map the keys on my Bluetooth keyboard to the correct characters since it was made for an iPad. A limitation of Android is an app can only input characters and keys if it is the SELECTED input method, which is why the Key Mapper keyboard needs to be chosen to use the KeyEvent and Text actions. I didn't design it to have an on-screen keyboard since I would be using the physical keyboard anyway. But after many requests and complaints I will implement the AOSP keyboard into the Key Mapper keyboard. This is also why there are a few settings controlling when to show the keyboard, since I wanted to make switching between the on-screen keyboard and the Key Mapper keyboard as simple as possible.
+
+### Why don't my volume buttons work when I press them?
+Give the app Do Not Disturb access in your device settings. At the top of the homescreen in the Key Mapper app there is a "Fix" button to do this.
+
+### How do I give the app WRITE_SECURE_SETTINGS permission?
+If your device is rooted, Key Mapper can grant itself the permission by enabling the "Key Mapper has root permissions" toggle in the settings.
+
+If your device isn't rooted...
+1. Enable developer options on your device by going to device Settings -> About Phone and tapping Build Number many times until it says you've enabled developer options. The location of the Build Number may vary between devices.
+2. Enable USB Debugging in developer options and plug your device into your PC.
+3. Download the [Android SDK platform tools](https://developer.android.com/studio/releases/platform-tools.html) from here and unzip it.
+4. Open a terminal/command prompt in the unzipped folder.
+5. Type `adb devices` and your device should show up in the list after you click the prompt on your phone to allow USB debugging from your PC.
+6. Type `adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS`. The package name is `io.github.sds100.keymapper.ci` for CI builds.
+7. You can now enable the accessibility service and choose the Key Mapper keyboard without going into the Android settings. This permission persists across reboots and needs to be granted everytime you install the app. More features which rely on this permission will come in the future. 😀
 
 ## Why aren't my Keymaps being triggered?
 1. Disable all battery and memory optimisation features on your device!
@@ -29,23 +44,8 @@ Many Bluetooth devices (like headphones) don't work unfortunately. Bluetooth key
 ### Why doesn't the app open in DEX mode?
 Samsung Dex doesn't allow apps with a 3rd party keyboard to open while in Dex mode. You can still configure key maps while out of Dex mode and your key maps which don't require the Key Mapper keyboard will still work in Dex mode.
 
-### Why don't my volume buttons work when I press them?
-Give the app Do Not Disturb access in your device settings. At the top of the homescreen in the Key Mapper app there is a "Fix" button to do this.
-
 ### Why doesn't the app uninstall?
 You have probably enabled the app's device administrator in your device's settings. To uninstall the app, you must turn it OFF. The location of the device admin settings page varies widely on devices but on skins close to stock-Android it is under "Security" -> "Device admin apps".
-
-### How do I give the app WRITE_SECURE_SETTINGS permission?
-If your device is rooted, Key Mapper can grant itself the permission by enabling the "Key Mapper has root permissions" toggle in the settings.
-
-If your device isn't rooted...
-1. Enable developer options on your device by going to device Settings -> About Phone and tapping Build Number many times until it says you've enabled developer options. The location of the Build Number may vary between devices.
-2. Enable USB Debugging in developer options and plug your device into your PC.
-3. Download the [Android SDK platform tools](https://developer.android.com/studio/releases/platform-tools.html) from here and unzip it.
-4. Open a terminal/command prompt in the unzipped folder.
-5. Type `adb devices` and your device should show up in the list after you click the prompt on your phone to allow USB debugging from your PC.
-6. Type `adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS`. The package name is `io.github.sds100.keymapper.ci` for CI builds.
-7. You can now enable the accessibility service and choose the Key Mapper keyboard without going into the Android settings. This permission persists across reboots and needs to be granted everytime you install the app. More features which rely on this permission will come in the future. 😀
 
 ### Why aren’t the “Keycode”, “Key” and “Text” actions working?
 The Key Mapper keyboard must be enabled in your device settings and chosen as the active keyboard.
@@ -63,7 +63,7 @@ Open the Key Mapper app and click "Fix" where it says, "the keyboard must be ena
 Change the active keyboard as described above to your preferred keyboard.
 
 ### Why isn’t the Key Mapper “choose keyboard” notification working?
-For Android 8.1 and newer root is required since Google has blocked the ability for apps to open the input method picker outside of the app. If your device isn’t rooted, Use the Android system's “Change keyboard” notification instead.
+On Android 8.1 and newer, ROOT permission is required since Google has blocked the ability for apps to open the input method picker outside of the app. Therefore, this feature is not available on these newer devices. If your device isn’t rooted, Use the Android system's “Change keyboard” notification instead by tapping somewhere you can type and pressing the notification in the notification drawer. If your version of Android doesn't show a notification then there might be an icon in your navigation bar.
 
 ### Volume increases to max/minimum when pressing power and the respective volume button when the phone is off
 This seems to be a bug with accessibility services on Android Pie and newer for some devices. It happens with the Macrodroid app as well when you only enable their accessibility service which filters keyevents. I tested Key Mapper with no code in the onKeyEvent function in the accessibility service and it still happens. I've tested it on a rooted OOS Android 10 OnePlus 6T, rooted stock Android Pie custom ROM on the OnePlus 6t, non-rooted OOS Android 10 OnePlus 7 Pro. It doesn't seem to happen with Android 10 on the Pixel 2.
