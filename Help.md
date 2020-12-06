@@ -5,22 +5,40 @@ This is why...
 
 I originally made the app so I could map the keys on my Bluetooth keyboard to the correct characters since it was made for an iPad. A limitation of Android is an app can only input characters and keys if it is the SELECTED input method, which is why the Key Mapper keyboard needs to be chosen to use the KeyEvent and Text actions. I didn't design it to have an on-screen keyboard since I would be using the physical keyboard anyway. But after many requests and complaints I will implement the AOSP keyboard into the Key Mapper keyboard. This is also why there are a few settings controlling when to show the keyboard, since I wanted to make switching between the on-screen keyboard and the Key Mapper keyboard as simple as possible.
 
+## KeyMapper Permissions
 ### Why don't my volume buttons work when I press them?
 Give the app Do Not Disturb access in your device settings. At the top of the homescreen in the Key Mapper app there is a "Fix" button to do this.
 
-### How do I give the app WRITE_SECURE_SETTINGS permission?
-If your device is rooted, Key Mapper can grant itself the permission by enabling the "Key Mapper has root permissions" toggle in the settings.
+### How do I give the app more permissions?
+If your device is **rooted**, Key Mapper can grant itself the permission by enabling the "Key Mapper has root permissions" toggle in the settings.
 
-If your device isn't rooted...
+If your device is **not rooted** you may have to do the following...
+
+#### Prepare debug interface (ADB)
 1. Enable developer options on your device by going to device Settings -> About Phone and tapping Build Number many times until it says you've enabled developer options. The location of the Build Number may vary between devices.
 2. Enable USB Debugging in developer options and plug your device into your PC.
 3. Download the [Android SDK platform tools](https://developer.android.com/studio/releases/platform-tools.html) from here and unzip it.
 4. Open a terminal/command prompt in the unzipped folder.
 5. Type `adb devices` and your device should show up in the list after you click the prompt on your phone to allow USB debugging from your PC.
-6. Type `adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS`. The package name is `io.github.sds100.keymapper.ci` for CI builds.
-7. You can now enable the accessibility service and choose the Key Mapper keyboard without going into the Android settings. This permission persists across reboots and needs to be granted everytime you install the app. More features which rely on this permission will come in the future. 😀
 
-## Why aren't my Keymaps being triggered?
+#### A. ENABLED_ACCESSIBILITY_SERVICES
+If you just need the accessibility service, e.g. to swap touch buttons, fix it with:
+
+6. To add KeyMapper to the List of the enabled accessibility providers, type `adb shell settings put secure ENABLED_ACCESSIBILITY_SERVICES io.github.sds100.keymapper/io.github.sds100.keymapper.service.MyAccessibilityService`. 
+
+#### B. WRITE_SECURE_SETTINGS
+If you need more features of KeyMapper, you may grant KeyMapper an entire set of the permissions ([Settings.Secure](https://developer.android.com/reference/android/provider/Settings.Secure.html)).
+
+6. Type `adb shell pm grant io.github.sds100.keymapper android.permission.WRITE_SECURE_SETTINGS`. You can now choose the Key Mapper keyboard without going into the Android settings. If you haven't done step [A.](#a-enabled_accessibility_services) proceed with fixing the [accessibility service](#how-do-i-enable-the-accessibility-service).
+
+_For CI builds the package name is_ `io.github.sds100.keymapper.ci`.
+
+More features which rely on this set of permission will come in the future. 😀
+
+These permissions persist across reboots but need to be granted after reinstalling the app. 
+
+## FAQ
+### Why aren't my Keymaps being triggered?
 1. Disable all battery and memory optimisation features on your device!
 2. Try **REBOOTING!**
 3. If you have made sure they are enabled and they have a trigger, restart the accessibility service by turning it off and on again (help below).
