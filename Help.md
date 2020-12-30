@@ -1,7 +1,7 @@
 ## HELP!!! I have no keyboard!!! 😱😱
-**Don't panic!** You still have your normal keyboard on your phone, I just haven't added one to the Key Mapper keyboard _yet_. So switch back to your other keyboard. It is coming in the 2.1 release. 
+**Don't panic!** You still have your normal keyboard on your phone. The keyboard built-in to Key Mapper, which is called the "Key Mapper Basic Input Method", has no GUI/buttons. You can install the [Key Mapper GUI Keyboard](https://play.google.com/store/apps/details?id=io.github.sds100.keymapper.inputmethod.latin) to get a proper keyboard which can perform Key Mapper actions.
 
-This is why...
+This is why the built-in one isn't a usable keyboard...
 
 I originally made the app so I could map the keys on my Bluetooth keyboard to the correct characters since it was made for an iPad. A limitation of Android is an app can only input characters and keys if it is the SELECTED input method, which is why the Key Mapper keyboard needs to be chosen to use the KeyEvent and Text actions. I didn't design it to have an on-screen keyboard since I would be using the physical keyboard anyway. But after many requests and complaints I will implement the AOSP keyboard into the Key Mapper keyboard. This is also why there are a few settings controlling when to show the keyboard, since I wanted to make switching between the on-screen keyboard and the Key Mapper keyboard as simple as possible.
 
@@ -39,7 +39,7 @@ These permissions persist across reboots but need to be granted after reinstalli
 
 ## FAQ
 ### Why aren't my Keymaps being triggered?
-1. Disable all battery and memory optimisation features on your device!
+1. Disable all battery and memory optimisation features on your device! Consult https://dontkillmyapp.com for how to fix this for each device.
 2. Try **REBOOTING!**
 3. If you have made sure they are enabled and they have a trigger, restart the accessibility service by turning it off and on again (help below).
 If none of these solve your problem, report an issue (bottom of this page).
@@ -54,13 +54,13 @@ Open the Key Mapper app and click “Fix”, where it says, “the accessibility
 If there isn't an Accessibility settings page on your device, follow the instructions on this page to give the app WRITE_SECURE_SETTINGS permission.
 
 ### Why don't my keymaps work outside the app but they do work when the app is open?
-Disable all battery and memory optimisation features on your device. If you have a Xiaomi device enable "no battery restrictions" for this app.
+Disable all battery and memory optimisation features on your device. If you have a Xiaomi device enable "no battery restrictions" for this app. Consult https://dontkillmyapp.com for how to fix this for each device.
 
 ### Why aren't the buttons on my Bluetooth device detected?
 Many Bluetooth devices (like headphones) don't work unfortunately. Bluetooth keyboards work most of the time. 
 
 ### Why doesn't the app open in DEX mode?
-Samsung Dex doesn't allow apps with a 3rd party keyboard to open while in Dex mode. You can still configure key maps while out of Dex mode and your key maps which don't require the Key Mapper keyboard will still work in Dex mode.
+Samsung Dex doesn't allow apps with a 3rd party keyboard to open while in Dex mode. You can still configure key maps while out of Dex mode and your key maps which don't require a Key Mapper keyboard will still work in Dex mode.
 
 ### Why doesn't the app uninstall?
 You have probably enabled the app's device administrator in your device's settings. To uninstall the app, you must turn it OFF. The location of the device admin settings page varies widely on devices but on skins close to stock-Android it is under "Security" -> "Device admin apps".
@@ -71,11 +71,11 @@ The Key Mapper keyboard must be enabled in your device settings and chosen as th
 Open the Key Mapper app and click "Fix" where it says, "the keyboard must be enabled". If that doesn't work…
 1.	Open your device Settings app.
 2.	Find and open the “Languages and Input” section. On some devices it might not be on the main screen and is sometimes under “System”.
-3.	Click on “Key Mapper Keyboard” to enable the keyboard. The toggle may be hidden under sub-menus on some devices.
+3.	Click on a Key Mapper keyboard to enable the keyboard. The toggle may be hidden under sub-menus on some devices.
 
 #### To choose Key Mapper as the active keyboard: ⌨️
 1.	Click on the “Choose keyboard” (“Choose input method” on older devices) notification. Or you can click "Choose Keyboard" by opening the menu at the bottom of the home screen within the app.
-2.	Click “Key Mapper Input Method”.
+2.	Click on a Key Mapper keyboard.
 
 ### How do I go back to my default keyboard?
 Change the active keyboard as described above to your preferred keyboard.
